@@ -2327,3 +2327,19 @@ html[dir="ltr"] .elementor-heading-title, html[dir="ltr"] .dark-card-title, html
   html[dir="ltr"] .floating-actions-container { right: 14px !important; }
   html[dir="ltr"] .footer-col, html[dir="ltr"] .footer-col-title { text-align: center; }
 }
+
+/* Arabic label on the English pages: clear and centred on phones */
+@media (max-width: 920px) {
+  .lang-switch[lang="ar"] .lang-short { font-size: 16px; line-height: 1.2; position: relative; top: -2px; }
+}
+@media (max-width: 420px) {
+  .lang-switch[lang="ar"] { padding: 0 11px; }
+  .lang-switch[lang="ar"] i { display: none; }
+}
+@media (max-width: 350px) {
+  html[dir="ltr"] .header-actions { gap: 6px !important; }
+  .lang-switch[lang="ar"] { padding: 0 6px; }
+}
+@media (max-width: 860px) {
+  .header-actions .header-phone-btn, .header-actions .header-phone-btn * { box-shadow: none !important; animation: none !important; }
+}
