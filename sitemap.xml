@@ -1,52 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- DOMAIN: replace YOUR-DOMAIN.com with the real domain before publishing -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-DOMAIN.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/furniture.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/furniture.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/decor.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/decor.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/office-furniture.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/office-furniture.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/services.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/services.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-1.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-1.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-2.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-2.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-3.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-3.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-4.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-4.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-5.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-5.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog-details-6.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://safadecor.com/blog-details-6.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
