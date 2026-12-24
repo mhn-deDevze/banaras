@@ -1,51 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://safadecor.com/</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/"/>
   </url>
   <url>
     <loc>https://safadecor.com/furniture.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/furniture.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/furniture.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/furniture.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/decor.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/decor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/decor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/decor.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/decor.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/decor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/decor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/decor.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/office-furniture.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/office-furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/office-furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/office-furniture.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/office-furniture.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/office-furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/office-furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/office-furniture.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/services.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/services.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/services.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/services.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-1.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-1.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-1.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-1.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-1.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-1.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-1.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-1.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-2.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-2.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-2.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-2.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-3.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-3.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-3.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-3.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-3.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-3.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-4.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-4.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-4.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-4.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-4.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-4.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-4.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-4.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-5.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-5.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-5.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-5.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-5.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-5.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-5.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-5.html"/>
   </url>
   <url>
     <loc>https://safadecor.com/blog-details-6.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-6.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-6.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-6.html"/>
+  </url>
+  <url>
+    <loc>https://safadecor.com/en/blog-details-6.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://safadecor.com/blog-details-6.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://safadecor.com/en/blog-details-6.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://safadecor.com/blog-details-6.html"/>
   </url>
 </urlset>

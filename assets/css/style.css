@@ -2259,3 +2259,77 @@ button, input, textarea, select {
   .gallery-grid-15 .gallery-item:last-child:nth-child(odd) { grid-column: 1 / -1; width: 100%; aspect-ratio: auto; }
   .gallery-grid-15 .gallery-item:last-child:nth-child(odd) img { width: 100%; height: 100%; object-fit: cover; }
 }
+
+/* Language button */
+.lang-switch { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 42px; padding: 0 14px; border: 1.5px solid #B18035; border-radius: 8px; background: #FFFFFF; color: #8A6426; font-family: 'Cairo', sans-serif; font-size: 15px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.lang-switch:hover, .lang-switch:focus-visible { background: #151B23; border-color: #151B23; color: #E2C58E; }
+.lang-switch .lang-short { display: none; }
+
+/* Navbar: stay on one line at every width */
+.header-nav { min-width: 0; }
+@media (max-width: 1420px) and (min-width: 1241px) {
+  .header-inner { gap: 14px; }
+  .nav-menu, .elementor-nav-menu { gap: 8px; }
+  .elementor-item, .nav-item a { font-size: 15.5px; padding: 6px 8px; }
+}
+@media (max-width: 1240px) and (min-width: 861px) {
+  .header-inner { gap: 10px; }
+  .nav-menu, .elementor-nav-menu { gap: 6px; }
+  .elementor-item, .nav-item a { font-size: 14.5px; padding: 6px 6px; }
+  .lang-switch { padding: 0 10px; font-size: 14px; }
+}
+@media (max-width: 1080px) and (min-width: 861px) {
+  .header-actions .header-phone-btn .elementor-button-text { display: none !important; }
+  .header-actions a.header-phone-btn { width: 42px; height: 42px; padding: 0 !important; justify-content: center; }
+}
+@media (max-width: 860px) {
+  .header-inner { gap: 8px; }
+  .header-actions { gap: 8px !important; }
+  .lang-switch { height: 42px; min-width: 42px; padding: 0 11px; gap: 6px; border-radius: 21px; font-size: 14px; }
+  .lang-switch .lang-full { display: none; }
+  .lang-switch .lang-short { display: inline; }
+}
+@media (max-width: 380px) {
+  .lang-switch { padding: 0; }
+  .lang-switch i { display: none; }
+}
+
+@media (max-width: 920px) and (min-width: 861px) {
+  .nav-menu, .elementor-nav-menu { gap: 2px; }
+  .elementor-item, .nav-item a { font-size: 14px; padding: 6px 4px; }
+  .lang-switch .lang-full { display: none; }
+  .lang-switch .lang-short { display: inline; }
+}
+@media (max-width: 380px) { html[dir="ltr"] .header-logo img.brand-logo-img { height: 44px !important; } }
+.mobile-drawer-menu .hours-badge-247 { font-size: 13px; margin-bottom: 10px; }
+
+/* Browser auto-translate (Chrome adds these classes): longer words must not break the navbar */
+html.translated-ltr .nav-menu, html.translated-rtl .nav-menu { gap: 4px; }
+html.translated-ltr .nav-item a, html.translated-rtl .nav-item a { font-size: 14px; padding: 6px 6px; white-space: normal; text-align: center; max-width: 130px; }
+@media (max-width: 1080px) and (min-width: 861px) {
+  html.translated-ltr .header-nav, html.translated-rtl .header-nav { display: none !important; }
+  html.translated-ltr .mobile-nav-toggle, html.translated-rtl .mobile-nav-toggle { display: flex; }
+}
+
+/* English pages: left-to-right layout */
+html[dir="ltr"] body { direction: ltr; text-align: left; }
+html[dir="ltr"] .hero-slide-contents,
+html[dir="ltr"] .feature-text-box,
+html[dir="ltr"] .dark-card-content,
+html[dir="ltr"] .blog-post-content,
+html[dir="ltr"] .info-table th,
+html[dir="ltr"] .info-table td { text-align: left; }
+html[dir="ltr"] .nav-item a::after { right: auto; left: 50%; transform: translateX(-50%); }
+html[dir="ltr"] .mobile-drawer-menu { right: auto; left: -340px; box-shadow: 5px 0 25px rgba(0,0,0,0.25); transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+html[dir="ltr"] .mobile-drawer-menu.active { right: auto; left: 0; }
+html[dir="ltr"] .slider-arrow-btn.prev { right: auto; left: 20px; }
+html[dir="ltr"] .slider-arrow-btn.next { left: auto; right: 20px; }
+html[dir="ltr"] .check-list li { padding-right: 0; padding-left: 28px; }
+html[dir="ltr"] .check-list li::before { right: auto; left: 0; }
+@media (min-width: 861px) { html[dir="ltr"] .footer-col-title::after { right: auto; left: 0; } }
+html[dir="ltr"] .floating-actions-container { left: auto !important; right: 20px !important; }
+html[dir="ltr"] .elementor-heading-title, html[dir="ltr"] .dark-card-title, html[dir="ltr"] .blog-post-title { line-height: 1.35; }
+@media (max-width: 860px) {
+  html[dir="ltr"] .floating-actions-container { right: 14px !important; }
+  html[dir="ltr"] .footer-col, html[dir="ltr"] .footer-col-title { text-align: center; }
+}

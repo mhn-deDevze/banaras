@@ -202,14 +202,15 @@ function initContactForm() {
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
+    const en = document.documentElement.dir === 'ltr';
     const val = (id) => (document.getElementById(id)?.value || '').trim();
     const message = [
-      'طلب خدمة',
-      `الاسم: ${val('clientName')}`,
-      `الجوال: ${val('clientPhone')}`,
-      `الخدمة: ${val('clientService')}`,
-      val('clientArea') && `الحي: ${val('clientArea')}`,
-      val('clientMsg') && `التفاصيل: ${val('clientMsg')}`
+      en ? 'Service request' : 'طلب خدمة',
+      `${en ? 'Name' : 'الاسم'}: ${val('clientName')}`,
+      `${en ? 'Mobile' : 'الجوال'}: ${val('clientPhone')}`,
+      `${en ? 'Service' : 'الخدمة'}: ${val('clientService')}`,
+      val('clientArea') && `${en ? 'District' : 'الحي'}: ${val('clientArea')}`,
+      val('clientMsg') && `${en ? 'Details' : 'التفاصيل'}: ${val('clientMsg')}`
     ].filter(Boolean).join('\n');
 
     window.open('https://wa.me/966595462392?text=' + encodeURIComponent(message), '_blank', 'noopener');
@@ -218,7 +219,7 @@ function initContactForm() {
     if (!btn) return;
     const originalText = btn.innerHTML;
     btn.disabled = true;
-    btn.innerHTML = '<i class="fab fa-whatsapp"></i> أكمل الإرسال من نافذة واتساب';
+    btn.innerHTML = '<i class="fab fa-whatsapp"></i> ' + (en ? 'Finish sending in WhatsApp' : 'أكمل الإرسال من نافذة واتساب');
     setTimeout(() => {
       btn.innerHTML = originalText;
       btn.disabled = false;
