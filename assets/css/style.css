@@ -4,7 +4,7 @@
    Phone / WhatsApp: +966 59 546 2392
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400&family=Roboto+Slab:wght@400;500;600;700&family=Didact+Gothic&family=DM+Sans:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap');
 
 :root {
   --color-primary: #151B23;
@@ -13,13 +13,13 @@
   --color-gold: #AD8F5F;
   --color-gold-btn: #B18035;
   --color-gold-muted: #9E8870;
-  --color-whatsapp: #0DD929;
+  --color-whatsapp: #0B7F3E;
   --color-text-dark: #000000;
   --color-text-body: #2B303A;
   --color-white: #FFFFFF;
   --container-max-width: 1280px;
-  --font-main: 'Cairo', 'Roboto', sans-serif;
-  --font-heading: 'Cairo', 'Poppins', sans-serif;
+  --font-main: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
+  --font-heading: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
 }
 
 /* Reset & Base Setup */
@@ -162,7 +162,7 @@ button, input, textarea, select {
 
 .elementor-item,
 .nav-item a {
-  font-family: 'Cairo', 'Roboto', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 16px;
   font-weight: 700;
   color: #1a202c;
@@ -179,7 +179,7 @@ button, input, textarea, select {
 .elementor-item.active,
 .nav-item.active a,
 .nav-item a:hover {
-  color: #B18035;
+  color: #85601F;
 }
 
 .elementor-item::after,
@@ -191,7 +191,7 @@ button, input, textarea, select {
   transform: translateX(50%);
   width: 0;
   height: 3px;
-  background-color: #B18035;
+  background-color: #94692A;
   border-radius: 2px;
   transition: width 0.3s ease;
 }
@@ -216,8 +216,8 @@ button, input, textarea, select {
 
 .elementor-element-6d8615e .elementor-button,
 .header-phone-btn {
-  background-color: #B18035;
-  font-family: 'Cairo', 'DM Sans', sans-serif;
+  background-color: #94692A;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 16px;
   font-weight: 700;
   color: #FFFFFF !important;
@@ -258,7 +258,7 @@ button, input, textarea, select {
 .elementor-menu-toggle,
 .mobile-nav-toggle {
   display: none;
-  background: #B18035;
+  background: #94692A;
   border: none;
   color: #FFFFFF;
   font-size: 1.3rem;
@@ -351,16 +351,16 @@ button, input, textarea, select {
 }
 
 .drawer-brand-title {
-  font-size: 1.05rem;
+  font-size: 18.5px;
   font-weight: 800;
   color: #151B23;
   line-height: 1.25;
 }
 
 .drawer-brand-desc {
-  font-size: 0.78rem;
+  font-size: 16px;
   font-weight: 600;
-  color: #B18035;
+  color: #85601F;
   margin-top: 2px;
 }
 
@@ -394,7 +394,7 @@ button, input, textarea, select {
 }
 
 .mobile-menu-items li a {
-  font-size: 1.05rem;
+  font-size: 18.5px;
   font-weight: 700;
   color: #151B23;
   padding: 12px 16px;
@@ -407,7 +407,7 @@ button, input, textarea, select {
 
 .mobile-menu-items li a i {
   color: #B18035;
-  font-size: 1.1rem;
+  font-size: 19px;
   width: 20px;
   text-align: center;
 }
@@ -415,7 +415,7 @@ button, input, textarea, select {
 .mobile-menu-items li.active a,
 .mobile-menu-items li a:hover {
   background-color: #F6F3EE;
-  color: #B18035;
+  color: #85601F;
 }
 
 .mobile-menu-items li.active a i,
@@ -435,7 +435,7 @@ button, input, textarea, select {
 .drawer-contact-actions .elementor-button {
   width: 100%;
   padding: 12px;
-  font-size: 16px;
+  font-size: 17.5px;
   border-radius: 8px;
 }
 
@@ -443,7 +443,7 @@ button, input, textarea, select {
    BUTTONS & ANIMATIONS (Zoom Pulse & Gold Shine)
    ========================================================================== */
 .elementor-button {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 20px;
   font-weight: 600;
   color: #FFFFFF !important;
@@ -463,7 +463,7 @@ button, input, textarea, select {
 }
 
 .btn-gold {
-  background-color: #B18035;
+  background-color: #94692A;
 }
 
 .btn-gold:hover {
@@ -472,7 +472,7 @@ button, input, textarea, select {
 }
 
 .btn-green {
-  background-color: #0DD929;
+  background-color: #0B7F3E;
 }
 
 .btn-green:hover {
@@ -585,7 +585,7 @@ button, input, textarea, select {
 }
 
 .hero-slide-title {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 46px;
   font-weight: 600;
   line-height: 1.25;
@@ -594,7 +594,7 @@ button, input, textarea, select {
 }
 
 .hero-slide-desc {
-  font-family: 'Roboto Slab', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 22px;
   font-weight: 400;
   color: #FFFFFF;
@@ -608,7 +608,7 @@ button, input, textarea, select {
   z-index: 10;
   background: rgba(0, 0, 0, 0.35);
   border: none;
-  color: #B18035;
+  color: #85601F;
   font-size: 1.8rem;
   width: 48px;
   height: 48px;
@@ -621,7 +621,7 @@ button, input, textarea, select {
 }
 
 .slider-arrow-btn:hover {
-  background: #B18035;
+  background: #94692A;
   color: #FFFFFF;
 }
 
@@ -648,7 +648,7 @@ button, input, textarea, select {
 }
 
 .slider-dot.active {
-  background-color: #B18035;
+  background-color: #94692A;
   width: 28px;
   border-radius: 8px;
 }
@@ -698,7 +698,7 @@ button, input, textarea, select {
 }
 
 .feature-text-box h2.elementor-heading-title {
-  font-family: 'Poppins', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 39px;
   font-weight: 600;
   color: #000000;
@@ -723,7 +723,7 @@ button, input, textarea, select {
 }
 
 .feature-text-box .elementor-widget-text-editor p {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 24px;
   font-weight: 500;
   line-height: 1.4em;
@@ -778,15 +778,15 @@ button, input, textarea, select {
 }
 
 .dark-card-title {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 30px;
   font-weight: 600;
-  color: #9E8870;
+  color: #85601F;
   margin-bottom: 8px;
 }
 
 .dark-card-title a {
-  color: #9E8870;
+  color: #85601F;
 }
 
 .dark-card-title a:hover {
@@ -794,7 +794,7 @@ button, input, textarea, select {
 }
 
 .dark-card-desc {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 22px;
   font-weight: 500;
   line-height: 1.4em;
@@ -841,7 +841,7 @@ button, input, textarea, select {
 
 .form-field-group label {
   display: block;
-  font-size: 1.05rem;
+  font-size: 18.5px;
   font-weight: 600;
   color: #151B23;
   margin-bottom: 6px;
@@ -853,7 +853,7 @@ button, input, textarea, select {
   background-color: #FFFFFF;
   border: 3px solid #151B23;
   border-radius: 9px;
-  font-size: 1.05rem;
+  font-size: 18.5px;
   color: #000000;
   outline: none;
   transition: border-color 0.3s;
@@ -877,7 +877,7 @@ button, input, textarea, select {
 }
 
 .btn-submit:hover {
-  background-color: #B18035;
+  background-color: #94692A;
 }
 
 /* ==========================================================================
@@ -890,10 +890,10 @@ button, input, textarea, select {
 }
 
 .videos-main-heading {
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 51px;
   font-weight: 600;
-  color: #B18035;
+  color: #85601F;
   margin-bottom: 35px;
 }
 
@@ -1010,11 +1010,11 @@ button, input, textarea, select {
 }
 
 .blog-post-title a:hover {
-  color: #B18035;
+  color: #85601F;
 }
 
 .blog-post-excerpt {
-  font-size: 1.05rem;
+  font-size: 18.5px;
   line-height: 1.8;
   color: #555555;
 }
@@ -1032,7 +1032,7 @@ button, input, textarea, select {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.95rem;
+  font-size: 16.5px;
 }
 
 .breadcrumbs-item a {
@@ -1041,7 +1041,7 @@ button, input, textarea, select {
 }
 
 .breadcrumbs-item a:hover {
-  color: #B18035;
+  color: #85601F;
 }
 
 .article-container {
@@ -1069,8 +1069,8 @@ button, input, textarea, select {
 .article-meta {
   display: flex;
   gap: 18px;
-  font-size: 0.95rem;
-  color: #777;
+  font-size: 16.5px;
+  color: #3F4650;
 }
 
 .article-featured-img {
@@ -1120,7 +1120,7 @@ button, input, textarea, select {
 }
 
 .footer-col-title {
-  font-family: 'Cairo', 'Poppins', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 24px;
   font-weight: 700;
   color: #000000;
@@ -1136,7 +1136,7 @@ button, input, textarea, select {
   right: 0;
   width: 48px;
   height: 3px;
-  background-color: #B18035;
+  background-color: #94692A;
   border-radius: 2px;
 }
 
@@ -1150,7 +1150,7 @@ button, input, textarea, select {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-family: 'Didact Gothic', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 19px;
   font-weight: 600;
   color: #000000;
@@ -1169,7 +1169,7 @@ button, input, textarea, select {
 }
 
 .footer-icon-item a:hover {
-  color: #B18035;
+  color: #85601F;
 }
 
 .footer-logo-box {
@@ -1193,7 +1193,7 @@ button, input, textarea, select {
 }
 
 .footer-logo-desc {
-  font-family: 'Didact Gothic', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 18px;
   font-weight: 600;
   color: #2B303A;
@@ -1203,7 +1203,7 @@ button, input, textarea, select {
 
 /* Gold Sub-Footer Bar (33a3879) */
 .subfooter-gold-bar {
-  background-color: #B18035;
+  background-color: #94692A;
   padding: 22px 0;
   color: #FFFFFF;
 }
@@ -1212,7 +1212,7 @@ button, input, textarea, select {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-family: 'Roboto', 'Cairo', sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
   font-size: 18px;
   font-weight: 500;
 }
@@ -1247,8 +1247,8 @@ button, input, textarea, select {
   transform: scale(1.1);
 }
 
-.floating-action-btn.whatsapp { background-color: #0DD929; }
-.floating-action-btn.phone { background-color: #B18035; }
+.floating-action-btn.whatsapp { background-color: #0B7F3E; }
+.floating-action-btn.phone { background-color: #94692A; }
 
 .lightbox-preview-modal {
   display: none;
@@ -1297,7 +1297,7 @@ button, input, textarea, select {
 
 .lightbox-close-icon:hover {
   transform: scale(1.2) rotate(90deg);
-  color: #B18035;
+  color: #85601F;
 }
 
 /* ==========================================================================
@@ -1428,11 +1428,11 @@ button, input, textarea, select {
 .anim-gold-shimmer {
   background: linear-gradient(
     90deg,
-    #B18035 0%,
+    #94692A 0%,
     #FFE5A3 25%,
-    #B18035 50%,
+    #94692A 50%,
     #D4AF37 75%,
-    #B18035 100%
+    #94692A 100%
   );
   background-size: 200% auto;
   color: transparent !important;
@@ -1639,11 +1639,11 @@ button, input, textarea, select {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  background: linear-gradient(135deg, #047857 0%, #065F46 100%);
   color: #FFFFFF;
   padding: 6px 14px;
   border-radius: 30px;
-  font-size: 0.95rem;
+  font-size: 16.5px;
   font-weight: 700;
   box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
   animation: pulseGreen 2.5s infinite;
@@ -1676,8 +1676,8 @@ button, input, textarea, select {
 }
 
 .areas-subtitle {
-  font-size: 16.5px;
-  color: #555;
+  font-size: 18px;
+  color: #333333;
   line-height: 1.7;
 }
 
@@ -1711,11 +1711,11 @@ button, input, textarea, select {
   height: 36px;
   border-radius: 50%;
   background: rgba(173, 143, 95, 0.12);
-  color: #AD8F5F;
+  color: #85601F;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.05rem;
+  font-size: 18.5px;
   flex-shrink: 0;
 }
 
@@ -1725,14 +1725,14 @@ button, input, textarea, select {
 }
 
 .area-pill-name {
-  font-size: 15px;
+  font-size: 16.5px;
   font-weight: 700;
   color: #151B23;
 }
 
 .area-pill-region {
-  font-size: 12.5px;
-  color: #777;
+  font-size: 16px;
+  color: #3F4650;
 }
 
 /* Feature Guarantees Bar */
@@ -1760,20 +1760,20 @@ button, input, textarea, select {
 
 .guarantee-badge-icon {
   font-size: 28px;
-  color: #B18035;
+  color: #85601F;
   margin-bottom: 10px;
 }
 
 .guarantee-badge-title {
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 700;
   color: #151B23;
   margin-bottom: 5px;
 }
 
 .guarantee-badge-desc {
-  font-size: 13.5px;
-  color: #666;
+  font-size: 16px;
+  color: #3F4650;
 }
 
 /* Google Map Embed Box */
@@ -1808,7 +1808,7 @@ button, input, textarea, select {
   padding: 9px 18px;
   border-radius: 30px;
   font-weight: 700;
-  font-size: 14.5px;
+  font-size: 16px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   transition: all 0.3s ease;
 }
@@ -1820,7 +1820,7 @@ button, input, textarea, select {
 }
 
 .floating-action-btn.sms {
-  background-color: #0284C7;
+  background-color: #0369A1;
 }
 
 .floating-action-btn.tiktok {
@@ -1895,7 +1895,7 @@ button, input, textarea, select {
     align-items: center !important;
     justify-content: center !important;
     font-size: 17px !important;
-    background: #B18035;
+    background: #94692A;
     color: #FFFFFF !important;
   }
   
@@ -1928,7 +1928,7 @@ button, input, textarea, select {
     text-align: center !important;
     max-width: 420px !important;
     margin: 0 auto !important;
-    font-size: 15px !important;
+    font-size: 16.5px !important;
     line-height: 1.7 !important;
   }
   .footer-col-title {
@@ -1948,7 +1948,7 @@ button, input, textarea, select {
   }
   .footer-icon-item {
     justify-content: center !important;
-    font-size: 15px !important;
+    font-size: 16.5px !important;
     text-align: center !important;
   }
   
@@ -1999,7 +1999,7 @@ button, input, textarea, select {
     text-align: center !important;
   }
   .hero-slide-desc {
-    font-size: clamp(0.9rem, 3.8vw, 1.05rem) !important;
+    font-size: clamp(1.05rem, 4.2vw, 1.15rem) !important;
     line-height: 1.6 !important;
     margin-bottom: 20px !important;
     text-align: center !important;
@@ -2010,7 +2010,7 @@ button, input, textarea, select {
     gap: 10px !important;
   }
   .elementor-buttons-wrap .elementor-button {
-    font-size: 14.5px !important;
+    font-size: 16px !important;
     padding: 10px 18px !important;
   }
   .slider-arrow-btn {
@@ -2045,10 +2045,10 @@ button, input, textarea, select {
     padding: 15px 10px !important;
   }
   .guarantee-badge-title {
-    font-size: 15px !important;
+    font-size: 16.5px !important;
   }
   .guarantee-badge-desc {
-    font-size: 12.5px !important;
+    font-size: 16px !important;
   }
   
   .areas-grid {
@@ -2062,13 +2062,13 @@ button, input, textarea, select {
   .area-pill-icon {
     width: 32px !important;
     height: 32px !important;
-    font-size: 0.95rem !important;
+    font-size: 16.5px !important;
   }
   .area-pill-name {
-    font-size: 14px !important;
+    font-size: 16px !important;
   }
   .area-pill-region {
-    font-size: 11.5px !important;
+    font-size: 16px !important;
   }
 
   .floating-actions-container {
@@ -2109,14 +2109,14 @@ button, input, textarea, select {
     line-height: 1.35 !important;
   }
   .elementor-widget-text-editor p {
-    font-size: 14.5px !important;
+    font-size: 16px !important;
     line-height: 1.65 !important;
   }
   .areas-main-title {
     font-size: 24px !important;
   }
   .areas-subtitle {
-    font-size: 14.5px !important;
+    font-size: 16px !important;
   }
   .elementor-buttons-wrap .elementor-button {
     width: 100% !important;
@@ -2127,18 +2127,18 @@ button, input, textarea, select {
     padding: 20px 14px !important;
   }
   .form-control, input, select, textarea {
-    font-size: 16px !important; /* Prevents auto-zoom in iOS Safari */
+    font-size: 17.5px !important; /* Prevents auto-zoom in iOS Safari */
     padding: 10px 12px !important;
   }
   .btn-submit {
-    font-size: 15.5px !important;
+    font-size: 17px !important;
     padding: 12px !important;
   }
   .subfooter-inner {
     flex-direction: column !important;
     gap: 8px !important;
     text-align: center !important;
-    font-size: 13.5px !important;
+    font-size: 16px !important;
   }
 }
 
@@ -2193,41 +2193,41 @@ button, input, textarea, select {
 
 /* Inner-page content blocks */
 .info-grid { margin: 0; }
-.guarantee-badge-title a:hover { color: #B18035; }
+.guarantee-badge-title a:hover { color: #85601F; }
 .steps-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 18px; }
 .step-item { background: #FFFFFF; border: 1px solid #ECECEC; border-top: 3px solid #AD8F5F; border-radius: 12px; padding: 22px 16px; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,0.04); }
 .step-num { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-bottom: 12px; border-radius: 50%; background: #151B23; color: #D2A552; font-size: 19px; font-weight: 800; }
 .check-list { list-style: none; margin: 14px 0 22px; }
-.check-list li { position: relative; padding-right: 28px; margin-bottom: 9px; font-size: 16.5px; line-height: 1.7; color: #2B303A; }
+.check-list li { position: relative; padding-right: 28px; margin-bottom: 9px; font-size: 18px; line-height: 1.7; color: #2B303A; }
 .check-list li::before { content: "\2713"; position: absolute; right: 0; top: 0; color: #B18035; font-weight: 800; }
 .info-table-wrap { max-width: 1000px; margin: 0 auto; border: 1px solid #E4DDD0; border-radius: 12px; overflow: hidden; background: #FFFFFF; }
-.info-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.7; }
+.info-table { width: 100%; border-collapse: collapse; font-size: 17.5px; line-height: 1.7; }
 .info-table th, .info-table td { padding: 14px 16px; text-align: right; border-bottom: 1px solid #ECEAE4; color: #2B303A; }
 .info-table thead th { background: #151B23; color: #E2C58E; font-weight: 700; }
 .info-table tbody th { color: #8A6426; font-weight: 700; }
 .info-table tbody tr:last-child > * { border-bottom: none; }
 .info-table tbody tr:nth-child(even) { background: #FAF8F4; }
-.info-note { max-width: 1000px; margin: 14px auto 22px; font-size: 14.5px !important; color: #666; text-align: center; }
+.info-note { max-width: 1000px; margin: 14px auto 22px; font-size: 16px !important; color: #3F4650; text-align: center; }
 .info-note a { color: #8A6426; font-weight: 700; text-decoration: underline; }
 .faq-list { max-width: 900px; margin: 0 auto 10px; }
 .faq-item { background: #FFFFFF; border: 1px solid #E4DDD0; border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
-.faq-item summary { list-style: none; cursor: pointer; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 14px; font-weight: 700; font-size: 17px; color: #151B23; }
+.faq-item summary { list-style: none; cursor: pointer; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 14px; font-weight: 700; font-size: 18.5px; color: #151B23; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after { content: "+"; flex: 0 0 auto; color: #B18035; font-size: 24px; line-height: 1; font-weight: 700; }
 .faq-item[open] summary::after { content: "\2212"; }
 .faq-item summary:focus-visible { outline: 2px solid #B18035; outline-offset: -2px; }
-.faq-item p { padding: 0 20px 18px; font-size: 16px; line-height: 1.85; color: #444; margin: 0; }
+.faq-item p { padding: 0 20px 18px; font-size: 17.5px; line-height: 1.85; color: #333333; margin: 0; }
 @media (max-width: 640px) {
   .info-grid { grid-template-columns: repeat(2, 1fr) !important; }
   .steps-grid { grid-template-columns: 1fr; gap: 12px; }
   .info-table thead { display: none; }
   .info-table, .info-table tbody, .info-table tr, .info-table th, .info-table td { display: block; width: 100%; }
   .info-table tr { padding: 10px 0; border-bottom: 1px solid #E4DDD0; }
-  .info-table th, .info-table td { border: none; padding: 5px 16px; font-size: 15px; }
+  .info-table th, .info-table td { border: none; padding: 5px 16px; font-size: 16.5px; }
   .info-table td::before { content: attr(data-label) ": "; font-weight: 700; color: #151B23; }
-  .check-list li { font-size: 15px; }
-  .faq-item summary { font-size: 15.5px; padding: 14px 16px; }
-  .faq-item p { font-size: 15px; padding: 0 16px 16px; }
+  .check-list li { font-size: 16.5px; }
+  .faq-item summary { font-size: 17px; padding: 14px 16px; }
+  .faq-item p { font-size: 16.5px; padding: 0 16px 16px; }
 }
 
 
@@ -2243,7 +2243,7 @@ button, input, textarea, select {
 @media (max-width: 860px) {
   .blog-photo { flex: 0 0 auto; width: 100%; min-height: 210px; }
   .contact-media-box.contact-info-panel { height: auto !important; min-height: 0 !important; padding: 34px 20px; gap: 24px; }
-  .contact-info-panel ul { font-size: 16px; }
+  .contact-info-panel ul { font-size: 17.5px; }
 }
 @media (max-width: 1024px) and (min-width: 861px) {
   .header-actions a.header-phone-btn { padding: 8px 10px !important; }
@@ -2255,7 +2255,7 @@ button, input, textarea, select {
 }
 
 /* Language button */
-.lang-switch { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 42px; padding: 0 14px; border: 1.5px solid #B18035; border-radius: 8px; background: #FFFFFF; color: #8A6426; font-family: 'Cairo', sans-serif; font-size: 15px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.lang-switch { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 42px; padding: 0 14px; border: 1.5px solid #B18035; border-radius: 8px; background: #FFFFFF; color: #8A6426; font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif; font-size: 15px; font-weight: 700; line-height: 1; white-space: nowrap; }
 .lang-switch:hover, .lang-switch:focus-visible { background: #151B23; border-color: #151B23; color: #E2C58E; }
 .lang-switch .lang-short { display: none; }
 
@@ -2295,7 +2295,7 @@ button, input, textarea, select {
   .lang-switch .lang-short { display: inline; }
 }
 @media (max-width: 380px) { html[dir="ltr"] .header-logo img.brand-logo-img { height: 44px !important; } }
-.mobile-drawer-menu .hours-badge-247 { font-size: 13px; margin-bottom: 10px; }
+.mobile-drawer-menu .hours-badge-247 { font-size: 16px; margin-bottom: 10px; }
 
 /* Browser auto-translate (Chrome adds these classes): longer words must not break the navbar */
 html.translated-ltr .nav-menu, html.translated-rtl .nav-menu { gap: 4px; }
@@ -2343,3 +2343,14 @@ html[dir="ltr"] .elementor-heading-title, html[dir="ltr"] .dark-card-title, html
 @media (max-width: 860px) {
   .header-actions .header-phone-btn, .header-actions .header-phone-btn * { box-shadow: none !important; animation: none !important; }
 }
+
+/* Larger menu text where there is room */
+@media (min-width: 1320px) {
+  .elementor-item, .nav-item a { font-size: 16.5px; padding: 6px 8px; }
+  .lang-switch { font-size: 16px; padding: 0 11px; }
+}
+@media (min-width: 861px) { .feature-text-box .elementor-button { font-size: 18px; padding-left: 20px; padding-right: 20px; } }
+.feature-text-box p, .dark-card-content p, .dark-card-desc, .guarantee-badge-desc { line-height: 1.65 !important; }
+.feature-text-box .elementor-heading-title, .hero-slide-title { line-height: 1.4 !important; }
+input::placeholder, textarea::placeholder { color: #595959 !important; opacity: 1; }
+@media (max-width: 860px) { .lang-switch .lang-short { font-size: 15.5px; } }
